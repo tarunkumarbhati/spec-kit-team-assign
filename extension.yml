@@ -15,13 +15,13 @@ requires:
 
 provides:
   commands:
-    - name: "speckit.team.setup"
+    - name: "team-assign.setup"
       file: "commands/team-setup.md"
       description: "Define your team members and their roles for task assignment"
-    - name: "speckit.team.assign"
+    - name: "team-assign.assign"
       file: "commands/team-assign.md"
-      description: "Assign tasks.md items to team members and split into subtasks"
-    - name: "speckit.team.board"
+      description: "Assign tasks.md items to human engineers and split into subtasks"
+    - name: "team-assign.board"
       file: "commands/team-board.md"
       description: "Generate a Markdown workboard showing who owns what"
 
